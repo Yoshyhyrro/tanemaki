@@ -4,7 +4,7 @@
     "slug": "tanemaki",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "icon.png",
     "userInterfaceStyle": "light",
     "splash": {
       "image": "./assets/splash.png",
@@ -30,7 +30,7 @@
     },
     "extra": {
       "eas": {
-        "projectId": "25aa97eb-a02d-441c-842a-72e2e48aef6b"
+        "projectId": "1a985401-106b-4424-b0f8-225bbf2b679a"
       }
     }
   }
